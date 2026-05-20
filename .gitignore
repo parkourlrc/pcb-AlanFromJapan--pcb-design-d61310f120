@@ -46,3 +46,6 @@ fp-info-cache
 # Autorouter files (exported from Pcbnew)
 *.dsn
 *.ses
+
+#seems a new thing with Kicad 10
+.history
