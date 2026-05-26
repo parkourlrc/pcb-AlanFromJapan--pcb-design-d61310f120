@@ -693,7 +693,7 @@
         "uuid": "4ee019f3-955f-4daa-b37e-1c1e17ab9008"
       }
     ],
-    "used_designators": "H1-4,SW1-4,C1-2,R1,J1-2,DS1",
+    "used_designators": "H1-4,SW1-4,C1-2,R1,J1-4,DS1",
     "variants": []
   },
   "sheets": [
