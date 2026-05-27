@@ -569,7 +569,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "GBRL/",
       "specctra_dsn": "",
       "vrml": ""
     },
